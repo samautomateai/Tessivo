@@ -13,7 +13,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_svg: 2.3.2
+  flutter_svg: 2.5.1
   material_ui: ^1.11.0
   tray_manager: 0.5.3
   window_manager: 0.5.2
